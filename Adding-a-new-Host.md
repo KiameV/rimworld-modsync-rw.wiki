@@ -6,7 +6,7 @@ Create a new file the inherits IHost. Consult the documentation in IHost for the
 
 ## ModToSyncFactory.cs
 ### CreateHost
-In the `if` block, add an `else if` statement for the new mod
+In the `if` block, add an `else if` statement for the new host
 ```
 if (HostEnum.Github.ToString().Equals(nameAttr.Value))
 {
