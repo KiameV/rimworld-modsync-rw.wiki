@@ -1,5 +1,3 @@
-Welcome to the **ModSync RW** wiki!
-
 # Adding a new Host
 ## Hosts/HostEnum.cs
 Add the new host here
