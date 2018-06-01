@@ -5,7 +5,7 @@ Add the new host here
 Create a new file the inherits IHost. Consult the documentation in IHost for the details of each method and consult Hosts/Github.cs for an example of how each method can be implemented.
 
 ## ModToSyncFactory.cs
-### CreateHost
+### Method `CreateHost`
 In the `if` block, add an `else if` statement for the new host
 ```
 if (HostEnum.Github.ToString().Equals(nameAttr.Value))
