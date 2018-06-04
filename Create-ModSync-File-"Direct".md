@@ -15,5 +15,7 @@ Navigate to **About** -> **About.xml** -> **Raw** (top-right part of the text po
 
 ### Download Uri
 The uri of the page from which the mod can be downloaded.
+
 **Do Not** link to the zip/rar file directly as ModSync RW will reject the creation of the ModSync file.
+
 This is to allow the user to know what they're downloading and from where.
