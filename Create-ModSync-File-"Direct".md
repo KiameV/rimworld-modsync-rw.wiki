@@ -19,3 +19,6 @@ The uri of the page from which the mod can be downloaded.
 **Do Not** link to the zip/rar file directly as ModSync RW will reject the creation of the ModSync file.
 
 This is to allow the user to know what they're downloading and from where.
+
+## Important Last Step
+Once the `ModSync.xml` file has been created in the *About* directory, make sure to upload the `ModSync.xml` file to reside in the same location as the *About.xml* that was used in the *About Uri* step above.
