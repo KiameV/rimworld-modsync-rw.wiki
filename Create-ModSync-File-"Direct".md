@@ -2,7 +2,7 @@
 
 ### Example Github repo
 **Note**: _Direct_ can be used for all sorts of repo / file sharing. Github will be used in this example.
-https://github.com/KiameV/rimworld-modsync-rw/
+`https://github.com/KiameV/rimworld-modsync-rw/`
 
 ### About Uri
 The uri for the raw-text version of the `About.xml` is located at:
