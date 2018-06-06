@@ -1,7 +1,9 @@
 ## ModSync Required Fields
 
 ### Example Gitlab repo
-https://gitlab.com/KiameV/rimworld-modsync-rw/
+> https://gitlab.com/KiameV/rimworld-modsync-rw/
+
+(doesn't actually exist so this will not lead anywhere)
 
 ### Owner
 The `Owner` is **KiameV**
