@@ -1,6 +1,6 @@
 ## ModSync Required Fields
 
-### Example Gitlab repo
+### Example Gitlab repo (doesn't actually exist so this link will not go anywhere)
 https://gitlab.com/KiameV/rimworld-modsync-rw/
 
 ### Owner
