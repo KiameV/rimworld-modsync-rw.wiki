@@ -1,7 +1,7 @@
 ## ModSync Required Fields
 
 ### Example Github repo
-https://github.com/KiameV/rimworld-modsync-rw/
+`https://github.com/KiameV/rimworld-modsync-rw/`
 
 ### Owner
 The `Owner` is **KiameV**
