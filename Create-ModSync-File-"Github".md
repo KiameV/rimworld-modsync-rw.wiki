@@ -1,6 +1,6 @@
 **Github** means the mod's files are stored in a Github repo. It is a requirement that there is a directory called **About** which contains `About.xml` and `ModSync.xml`.
 
-## Createing a ModSync.xml file
+## Creating a `ModSync.xml` file
 1. Make sure **Developer Mode** is enabled in the **Options**
 1. Navigate to **Mods**
 1. Select the mod to add ModSync to
