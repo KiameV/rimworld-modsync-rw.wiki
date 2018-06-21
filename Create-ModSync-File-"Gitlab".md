@@ -16,7 +16,7 @@ If the **About** directory is elsewhere, say
 `https://gitlab.com/KiameV/rimworld-modsync-rw/Mods/About`
 The _About Dir_ value will be `Mods/About`
 
-Note: The *About* directory is where `About.xml` and `ModSync.xml` are located.
+Note: The **About** directory is where `About.xml` and `ModSync.xml` are located.
 
 ### Download Page
 * `Main Page` - Use this if you want your users to download your repo from the main page
