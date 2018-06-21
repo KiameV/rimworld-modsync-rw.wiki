@@ -1,6 +1,6 @@
-**Direct** means this mod will point directly to the hosted About.xml, ModSync.xml, and Mod (zip). The mod might be hosted in a a repo or in at a file-sharing location.
+**Direct** means this mod will point directly to the hosted `About.xml`, `ModSync.xml`, and `Mod (zip)`. The mod might be hosted in a a repo or in at a file-sharing location.
 
-## Createing a ModSync.xml file
+## Creating a `ModSync.xml` file
 1. Make sure **Developer Mode** is enabled in the **Options**
 1. Navigate to **Mods**
 1. Select the mod to add ModSync to
