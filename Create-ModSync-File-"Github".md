@@ -1,3 +1,10 @@
+## Createing a ModSync.xml file
+1. Make sure **Developer Mode** is enabled in the **Options**
+1. Navigate to **Mods**
+1. Select the mod to add ModSync to
+1. On the right side there will be a new button **Create ModSync File**
+- Note: Once the ModSync file is create the button will say **Update ModSync File** which can be used to update the ModSync version number.
+
 ## ModSync Required Fields
 
 ### Example Github repo
