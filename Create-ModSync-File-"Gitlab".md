@@ -1,4 +1,6 @@
-## Createing a ModSync.xml file
+**Gitlab** means the mod's files are stored in a Gitlab repo. It is a requirement that there is a directory called **About** which contains `About.xml` and `ModSync.xml`.
+
+## Creating a `ModSync.xml` file
 1. Make sure **Developer Mode** is enabled in the **Options**
 1. Navigate to **Mods**
 1. Select the mod to add ModSync to
